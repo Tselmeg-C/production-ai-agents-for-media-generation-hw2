@@ -1,2 +1,6 @@
 .venv
 .env
+judge-fixtures/
+aws/
+out/
+awscliv2.zip
