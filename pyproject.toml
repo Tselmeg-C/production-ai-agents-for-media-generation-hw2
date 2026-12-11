@@ -1,0 +1,24 @@
+[project]
+name = "production-ai-agents-for-media-generation-hw2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Tselmeg Chenlemuge", email = "64394100+Tselmeg-C@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "jupyter>=1.1.1",
+    "nebius-serverless>=0.2.1,<0.3",
+    "pillow>=13.0.0",
+    "pydantic-ai>=2.80.0",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+production-ai-agents-for-media-generation-hw2 = "production_ai_agents_for_media_generation_hw2:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
